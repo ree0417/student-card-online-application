@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Google Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+<div class="login-container">
+
+    <!-- Back Button -->
+    <a href="index.html" class="back-btn">
+        <span class="material-icons">arrow_back</span>
+        Back
+    </a>
+
+    <!-- University Logo -->
+    <img src="background and Logo/header-logo-main.png"
+         alt="Walter Sisulu University Logo"
+         class="login-logo">
+
+    <h1>Student Login</h1>
+
+    <div class="login-box">
+
+        <h2>Enter your student email and password</h2>
+
+        <form id="loginForm">
+
+    <label for="email">Student Email</label>
+    <input
+        type="email"
+        id="email"
+        placeholder="Enter your student email"
+        required>
+
+    <label for="password">Password</label>
+    <input
+        type="password"
+        id="password"
+        placeholder="Enter your password"
+        required>
+
+    <button type="submit">Log In</button>
+
+    <p class="forgot-password">
+                <a href="forgot-password.html">
+                    Forgot Password?
+                </a>
+            </p>
+
+            <p class="signup-link">
+                Don't have an account?
+                <a href="student-signup.html">
+                    Create one
+                </a>
+            </p>
+    </div>
+
+</div>
+</form>
+
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="supabase.js"></script>
+<script src="login.js"></script>
+
+</body>
+</html>

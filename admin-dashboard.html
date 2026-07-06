@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Administrator Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+
+    <div class="sidebar">
+
+        <img src="background and Logo/header-logo-main.png"
+             alt="WSU Logo"
+             class="logo">
+
+        <a href="admin-dashboard.html" class="menu active">
+            Dashboard
+        </a>
+
+        <a href="manage-applications.html" class="menu">
+            Manage Applications
+        </a>
+
+        <a href="manage-students.html" class="menu">
+            Manage Students
+        </a>
+
+        <a href="approved-applications.html" class="menu">
+            Approved Applications
+        </a>
+
+        <a href="rejected-applications.html" class="menu">
+            Rejected Applications
+        </a>
+
+        <a href="reports.html" class="menu">
+            Reports
+        </a>
+
+        <a href="index.html" class="logout">
+
+            <span class="material-icons">logout</span>
+
+            LOGOUT
+
+        </a>
+
+    </div>
+
+    <!-- Main Content -->
+
+    <div class="main-content">
+
+        <h1 id="welcomeAdmin"></h1>
+
+        <p>Select an option below.</p>
+
+        <!-- Dashboard Cards -->
+
+        <div class="card">
+
+            <span class="material-icons icon">
+                assignment
+            </span>
+
+            <div class="text">
+
+                <h2>Manage Applications</h2>
+
+                <p>
+                    View, review, approve or reject
+                    student card applications.
+                </p>
+
+            </div>
+
+            <span class="material-icons arrow">
+                chevron_right
+            </span>
+
+        </div>
+
+        <div class="card">
+
+            <span class="material-icons icon">
+                people
+            </span>
+
+            <div class="text">
+
+                <h2>Manage Students</h2>
+
+                <p>
+                    Search, view and manage
+                    registered students.
+                </p>
+
+            </div>
+
+            <span class="material-icons arrow">
+                chevron_right
+            </span>
+
+        </div>
+
+        <div class="card">
+
+            <span class="material-icons icon">
+                verified
+            </span>
+
+            <div class="text">
+
+                <h2>Approved Applications</h2>
+
+                <p>
+                    View all approved student card applications.
+                </p>
+
+            </div>
+
+            <span class="material-icons arrow">
+                chevron_right
+            </span>
+
+        </div>
+
+        <div class="card">
+
+            <span class="material-icons icon">
+                cancel
+            </span>
+
+            <div class="text">
+
+                <h2>Rejected Applications</h2>
+
+                <p>
+                    View applications that were rejected.
+                </p>
+
+            </div>
+
+            <span class="material-icons arrow">
+                chevron_right
+            </span>
+
+        </div>
+
+        <div class="card">
+
+            <span class="material-icons icon">
+                analytics
+            </span>
+
+            <div class="text">
+
+                <h2>Generate Reports</h2>
+
+                <p>
+                    View application statistics and generate reports.
+                </p>
+
+            </div>
+
+            <span class="material-icons arrow">
+                chevron_right
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="admin-auth.js"></script>
+<script src="admin-dashboard.js"></script>
+
+</body>
+</html>

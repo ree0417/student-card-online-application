@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+<div class="dashboard-container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+
+        <img src="background and Logo/header-logo-main.png" alt="WSU Logo" class="logo">
+
+        <a href="student-dashboard.html" class="menu active">
+            Dashboard
+        </a>
+
+        <a href="apply-card.html" class="menu">
+            Apply for Student Card
+        </a>
+
+        <a href="application-status.html" class="menu">
+            Application Status
+        </a>
+
+        <a href="index.html" class="logout">
+            <span class="material-icons">logout</span>
+            LOGOUT
+        </a>
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+        <h1 id="welcomeMessage"></h1>
+
+        <p>What would you like to do?</p>
+
+        <div class="card">
+
+            <span class="material-icons icon">
+                description
+            </span>
+
+            <div class="text">
+
+                <h2>Apply for Student Card</h2>
+
+                <p>
+                    Click to fill in the form and upload
+                    required documents to apply for
+                    your student card.
+                </p>
+
+            </div>
+
+            <span class="material-icons arrow">
+                chevron_right
+            </span>
+
+        </div>
+
+        <div class="card">
+
+            <span class="material-icons icon">
+                fact_check
+            </span>
+
+            <div class="text">
+
+                <h2>View Application Status</h2>
+
+                <p>
+                    Click to track your application.
+                </p>
+
+            </div>
+
+            <span class="material-icons arrow">
+                chevron_right
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase.js"></script>
+<script src="dashboard.js"></script>
+
+</body>
+</html>

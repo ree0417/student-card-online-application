@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Student Account</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Material Icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+<div class="signup-container">
+
+    <!-- Left Side -->
+   <div class="left-panel">
+
+    <img src="background and Logo/header-logo-main.png"
+         class="signup-logo"
+         alt="WSU Logo">
+
+    <h2>Create Your<br>Student Account</h2>
+    <p class="description">
+        Create your student account to manage your student card application easily.
+    </p>
+
+    <div class="contact">
+
+        <h3>Get in touch</h3>
+
+        <p>
+            <strong>Email address:</strong><br>
+            enquiries@wsu.ac.za
+        </p>
+
+        <p>
+            <strong>East London:</strong><br>
+            043 702 9200
+        </p>
+
+        <p>
+            <strong>Potsdam:</strong><br>
+            043 708 5200
+        </p>
+
+    </div>
+
+    <a href="student-login.html" class="back-button">
+        <span class="material-icons">arrow_back</span>
+    </a>
+
+</div>
+
+    <!-- Right Side -->
+    <div class="right-panel">
+
+        <h1>Create Account</h1>
+
+        <p class="subtitle">
+            Fill in details to create account.
+        </p>
+
+        <form id="signupForm">
+
+    <label>First Name<span>*</span></label>
+    <input type="text" id="firstName" required>
+
+    <label>Last Name<span>*</span></label>
+    <input type="text" id="lastName" required>
+
+    <label>Student Number<span>*</span></label>
+    <input type="text" id="studentNumber" required>
+
+    <label>Student Email<span>*</span></label>
+    <input
+        type="email"
+        id="email"
+        readonly
+        >
+
+    <label>Phone Number<span>*</span></label>
+    <input type="tel" id="phone" required>
+
+    <label>Password<span>*</span></label>
+    <input type="password" id="password" required>
+
+    <label>Confirm Password<span>*</span></label>
+    <input type="password" id="confirmPassword" required>
+
+    <button type="submit">
+        Create Account
+    </button>
+        <p class="login-link">
+                        <a href="student-login.html">Already have an account?</a>
+                    </p>
+</form>
+
+    </div>
+<span>*</span>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script src="supabase.js"></script>
+<script src="signup.js"></script>
+
+</body>
+
+</body>
+</html>
